@@ -1,0 +1,212 @@
+[
+  {
+    "id": 0,
+    "abbr": null,
+    "name": "DJ Young",
+    "image": "./images/dj_young/logo.jpg",
+    "songs": [
+      {
+        "id": 0,
+        "image": "./images/DJ_YOUNG/0.jpg",
+        "name": "Pixel Cat",
+        "src": "./songs/dj_young/Pixel_Cat.mp3"
+      },
+      {
+        "id": 1,
+        "image": "./images/DJ_YOUNG/1.jpg",
+        "name": "Pixel Pig",
+        "src": "./songs/dj_young/Pixel_Pig.mp3"
+      },
+      {
+        "id": 2,
+        "image": "./images/DJ_YOUNG/2.jpg",
+        "name": "Pixel Pig (slowed)",
+        "src": "./songs/dj_young/Pixel_Pig_Slowed.mp3"
+      }
+    ] 
+  },
+  {
+    "id": 1,
+    "abbr": null,
+    "name": "K-391",
+    "image": "./images/K-391/logo.jpg",
+    "songs": [
+      {
+        "id": 10,
+        "image": "./images/K-391/0.jpg",
+        "name": "Lonely_World",
+        "src": "./songs/K-391/Lonely_World.mp3"
+      },
+      {
+        "id": 11,
+        "image": "./images/K-391/1.jpg",
+        "name": "Fantastic",
+        "src": "./songs/K-391/Fantastic.mp3"
+      },
+      {
+        "id": 12,
+        "image": "./images/K-391/0.jpg",
+        "name": "Nice TakeOff",
+        "src": "./songs/K-391/Nice_Takeoff.mp3"
+      },
+      {
+        "id": 13,
+        "image": "./images/K-391/1.jpg",
+        "name": "This Is Felicitas",
+        "src": "./songs/K-391/This_Is_Felicitas.mp3"
+      },
+      {
+        "id": 14,
+        "image": "./images/K-391/0.jpg",
+        "name": "Triple Rush",
+        "src": "./songs/K-391/Triple_Rush.mp3"
+      } 
+    ] 
+  },
+  {
+    "id": 2,
+    "abbr": null,
+    "name": "ivoxygen",
+    "image": "./images/ivoxygen/logo.jpg",
+    "songs": [
+      {
+        "id": 20,
+        "image": "./images/ivoxygen/0.jpg",
+        "name": "deja vu",
+        "src": "./songs/ivoxygen/deja_vu.mp3"
+      },
+      {
+        "id": 21,
+        "image": "./images/ivoxygen/1.jpg",
+        "name": "deja vu (sped up)",
+        "src": "./songs/ivoxygen/deja_vu_sped_up.mp3"
+      },
+      {
+        "id": 22,
+        "image": "./images/ivoxygen/2.jpg",
+        "name": "INTERNET LOVE",
+        "src": "./songs/ivoxygen/INTERNET_LOVE.mp3"
+      },
+      {
+        "id": 23,
+        "image": "./images/ivoxygen/3.jpg",
+        "name": "KOWLOON",
+        "src": "./songs/ivoxygen/KOWLOON.mp3"
+      },
+      {
+        "id": 24,
+        "image": "./images/ivoxygen/4.jpg",
+        "name": "Skin",
+        "src": "./songs/ivoxygen/Skin.mp3"
+      }
+    ] 
+  },
+  {
+    "id": 3,
+    "abbr": null,
+    "name": "Odetari",
+    "image": "./images/odetari/logo.jpg",
+    "songs": [
+      {
+        "id": 30,
+        "image": "./images/odetari/0.jpg",
+        "name": "Heavy Love",
+        "src": "./songs/odetari/heavy_love.mp3"
+      },
+      {
+        "id": 31,
+        "image": "./images/odetari/1.jpg",
+        "name": "Look Don't Touch",
+        "src": "./songs/odetari/LOOK_DON_T_TOUCH.mp3"
+      },
+      {
+        "id": 32,
+        "image": "./images/odetari/2.jpg",
+        "name": "Wet Dreams",
+        "src": "./songs/odetari/WET_DREAMS.mp3"
+      },
+      {
+        "id": 33,
+        "image": "./images/odetari/3.jpg",
+        "name": "You're Too Slow",
+        "src": "./songs/odetari/YOU_RE_TOO_SLOW.mp3"
+      }
+    ] 
+  },
+  {
+    "id": 4,
+    "abbr": null,
+    "name": "Silent Partner",
+    "image": "./images/silent_partner/logo.jpg",
+    "songs": [
+      {
+        "id": 40,
+        "image": "./images/silent_partner/0.jpg",
+        "name": "Blue Skies",
+        "src": "./songs/silent_partner/blue_skies.mp3"
+      },
+      {
+        "id": 41,
+        "image": "./images/silent_partner/1.png",
+        "name": "Dog and Pony Show",
+        "src": "./songs/silent_partner/Dog_and_Pony_Show.mp3"
+      },
+      {
+        "id": 42,
+        "image": "./images/silent_partner/2.jpg",
+        "name": "Spring In My Step",
+        "src": "./songs/silent_partner/Spring_In_My_Step.mp3"
+      },
+      {
+        "id": 43,
+        "image": "./images/silent_partner/3.png",
+        "name": "Sugar Zone",
+        "src": "./songs/silent_partner/sugar_zone.mp3"
+      },
+      {
+        "id": 44,
+        "image": "./images/silent_partner/4.png",
+        "name": "YouTube",
+        "src": "./songs/silent_partner/youtube.mp3"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "abbr": null,
+    "name": "Tobu",
+    "image": "./images/Tobu/logo.jpg",
+    "songs": [
+      {
+        "id": 50,
+        "image": "./images/Tobu/0.jpg",
+        "name": "Candyland",
+        "src": "./songs/Tobu/Candyland.mp3"
+      },
+      {
+        "id": 51,
+        "image": "./images/Tobu/1.jpg",
+        "name": "Infectious",
+        "src": "./songs/Tobu/Infectious.mp3"
+      },
+      {
+        "id": 52,
+        "image": "./images/Tobu/2.jpg",
+        "name": "Roots",
+        "src": "./songs/Tobu/Roots.mp3"
+      },
+      {
+        "id": 53,
+        "image": "./images/Tobu/3.jpg",
+        "name": "Sunburst",
+        "src": "./songs/Tobu/Sunburst.mp3"
+      },
+      {
+        "id": 54,
+        "image": "./images/Tobu/4.jpg",
+        "name": "Turn It Up",
+        "src": "./songs/Tobu/Turn_It_Up.mp3"
+      }
+    ]
+  }
+]
